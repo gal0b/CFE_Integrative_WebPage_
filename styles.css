@@ -1,0 +1,355 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f6f9f4;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #145c42;
+  line-height: 1.6;
+}
+.header {
+  background-color: #f6f9f4;
+  padding: 12px 24px;
+  border-bottom: 2px solid #8ee0a7;
+}
+.barra-verde {
+  background-color: #145c42;
+  height: 80px;
+  border-radius: 9999px;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu-izquierdo {
+  width: 38%;
+  display: flex;
+  align-items: center;
+}
+.menu-izquierdo a {
+  background-color: #8ee0a7;
+  color: #145c42;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-right: 8px;
+}
+.menu-izquierdo a:hover {
+  background-color: #f6f9f4;
+}
+.menu-izquierdo a.active {
+  background-color: #f6f9f4;
+  border-bottom: 3px solid #8ee0a7;
+}
+.espacio-logo {
+  background-color: #f6f9f4;
+  height: 84px;
+  width: 24%;
+  min-width: 240px;
+  border-radius: 9999px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.espacio-logo a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.espacio-logo img {
+  height: 175px;
+  width: auto;
+  display: block;
+}
+.menu-derecho {
+  width: 38%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.menu-derecho a {
+  background-color: #8ee0a7;
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  margin-left: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.menu-derecho a:hover {
+  background-color: #f6f9f4;
+}
+.menu-derecho img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+.hero {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-texto {
+  width: 48%;
+}
+.small-caps {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #145c42;
+  margin-bottom: 14px;
+}
+.hero-texto h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  color: #145c42;
+  margin-bottom: 18px;
+}
+.divider {
+  width: 80px;
+  height: 3px;
+  background-color: #8ee0a7;
+  margin: 18px 0;
+}
+.divider-center {
+  width: 80px;
+  height: 3px;
+  background-color: #8ee0a7;
+  margin: 18px auto;
+}
+.descripcion {
+  font-size: 17px;
+  color: #145c42;
+  margin-bottom: 28px;
+}
+.button-area {
+  margin: 25px 0;
+}
+.button {
+  display: inline-block;
+  background-color: #145c42;
+  color: #f6f9f4;
+  text-decoration: none;
+  padding: 14px 26px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+  font-weight: bold;
+  border: 2px solid #8ee0a7;
+  border-radius: 8px;
+  margin-right: 12px;
+}
+.button:hover {
+  background-color: #8ee0a7;
+  color: #145c42;
+}
+.button-claro {
+  display: inline-block;
+  background-color: #8ee0a7;
+  color: #145c42;
+  text-decoration: none;
+  padding: 14px 24px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+  font-weight: bold;
+  border: 2px solid #145c42;
+  border-radius: 8px;
+}
+.button-claro:hover {
+  background-color: #145c42;
+  color: #f6f9f4;
+}
+.pie-texto {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-top: 2px solid #8ee0a7;
+  padding-top: 16px;
+  margin-top: 30px;
+}
+.hero-imagenes {
+  width: 48%;
+}
+.imagen-principal {
+  width: 100%;
+  height: 270px;
+  border: 3px solid #8ee0a7;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background-color: #8ee0a7;
+  box-shadow: 0 8px 20px rgba(20, 92, 66, 0.18);
+}
+.imagenes-secundarias {
+  display: flex;
+  justify-content: space-between;
+}
+.imagen-chica {
+  width: 48.5%;
+  height: 160px;
+  border: 3px solid #8ee0a7;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: #8ee0a7;
+  box-shadow: 0 8px 20px rgba(20, 92, 66, 0.15);
+}
+.hero-imagenes img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.container {
+  max-width: 960px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+.section-header h1 {
+  font-size: 40px;
+  color: #145c42;
+}
+.card {
+  background-color: #f6f9f4;
+  border: 2px solid #8ee0a7;
+  outline: 6px solid #f6f9f4;
+  border-radius: 14px;
+  padding: 35px 32px;
+  margin-bottom: 36px;
+  box-shadow: 0 10px 25px rgba(20, 92, 66, 0.15);
+}
+.card h2 {
+  font-size: 26px;
+  color: #145c42;
+  margin-bottom: 10px;
+}
+.card h3 {
+  font-size: 19px;
+  color: #145c42;
+  margin-bottom: 8px;
+}
+.card p {
+  margin-bottom: 14px;
+}
+.fila-cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.mini-card {
+  width: 31.5%;
+  background-color: #f6f9f4;
+  border: 2px solid #8ee0a7;
+  border-radius: 14px;
+  padding: 24px 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 18px rgba(20, 92, 66, 0.12);
+}
+.etiqueta {
+  display: inline-block;
+  background-color: #8ee0a7;
+  color: #145c42;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  margin-bottom: 12px;
+}
+.lista-simple {
+  list-style-type: square;
+  padding-left: 22px;
+  margin-bottom: 18px;
+}
+.lista-simple li {
+  margin-bottom: 8px;
+}
+.lista-pasos {
+  padding-left: 22px;
+  margin-bottom: 18px;
+}
+.lista-pasos li {
+  margin-bottom: 10px;
+}
+.map-box {
+  border: 4px solid #8ee0a7;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 18px;
+}
+.map-box iframe {
+  width: 100%;
+  height: 340px;
+  border: 0;
+  display: block;
+}
+.footer {
+  background-color: #145c42;
+  color: #f6f9f4;
+  text-align: left;
+  padding: 24px 20px;
+  border-top: 4px solid #8ee0a7;
+  margin-top: 40px;
+}
+.footer p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+@media (max-width: 900px) {
+  .barra-verde {
+    flex-direction: column;
+    height: auto;
+    border-radius: 20px;
+    padding: 16px;
+  }
+  .menu-izquierdo,
+  .espacio-logo,
+  .menu-derecho {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 6px 0;
+  }
+  .menu-izquierdo a,
+  .menu-derecho a {
+    margin: 4px;
+  }
+  .espacio-logo {
+    height: 70px;
+  }
+  .espacio-logo img {
+    height: 145px;
+  }
+  .hero {
+    flex-direction: column;
+  }
+  .hero-texto,
+  .hero-imagenes,
+  .mini-card {
+    width: 100%;
+  }
+  .hero-texto {
+    margin-bottom: 30px;
+  }
+  .hero-texto h1 {
+    font-size: 38px;
+  }
+}
